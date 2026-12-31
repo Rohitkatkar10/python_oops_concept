@@ -1,4 +1,4 @@
-name: Python CI Workflow
+name: Reusable Python CI Workflow
 run-name: 'Running workflow for: ${{github.workflow}}'
 
 on:
