@@ -3,6 +3,27 @@ run-name: 'Running workflow for: ${{github.workflow}}'
 
 on:
   workflow_call:
+    inputs:
+      run_unit_tests:
+        description: Run Unit tests
+        required: false
+        default: true
+        type: boolean
+      run_sonar:
+        description: Run sonarqube analysis
+        required: false
+        default: false
+        type: boolean
+      run_build:
+        description: Build application image
+        required: false
+        default: false
+        type: boolean
+      run_push_image:
+        description: Push application image to registry
+        required: false
+        default: false
+        type: boolean
     secrets:
       SONAR_TOKEN:
         required: true
